@@ -12,3 +12,15 @@ public/data/index/
 .DS_Store
 Thumbs.db
 *.log
+.env.local
+
+# Generated AIRAC snapshots
+public/data/airac-index/
+__pycache__/
+
+# Original EAIP and AIRAC data (keep directories, ignore contents)
+/public/data/eaip/*
+!/public/data/eaip/.gitkeep
+
+/Dataset/*
+!/Dataset/.gitkeep
